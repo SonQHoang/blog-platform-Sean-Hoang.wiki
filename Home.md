@@ -1,1 +1,1 @@
-Welcome to the blog-platform-Sean-Hoang wiki!
+Welcome to my blog site!
